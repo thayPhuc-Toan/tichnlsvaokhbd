@@ -398,19 +398,7 @@ const ResultDisplay: React.FC<ResultDisplayProps> = ({ result, loading, onReset 
       children.push(new Paragraph({
           children: [
               new TextRun({
-                  text: "Dòng gạch chân là năng lực số, màu đỏ là năng lực AI, in nghiêng là tích hợp khuyết tật hòa nhập",
-                  color: "FF0000",
-                  size: 28,
-                  font: "Times New Roman"
-              })
-          ],
-          spacing: PARAGRAPH_SPACING,
-          alignment: AlignmentType.LEFT
-      }));
-      children.push(new Paragraph({
-          children: [
-              new TextRun({
-                  text: "Hãy sử dụng Add-in chuẩn hóa Word của Giáo viên đổi mới để chuyển các công thức Toán học, Hóa học nếu muốn đẹp hơn. Link tại: https://giaoviendoimoi.com/tien-ich-giao-duc",
+                  text: "Dòng gạch chân là năng lực số, màu đỏ là năng lực AI",
                   color: "FF0000",
                   size: 28,
                   font: "Times New Roman"
